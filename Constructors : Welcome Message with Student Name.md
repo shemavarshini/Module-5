@@ -1,4 +1,4 @@
-# # Constructors in Python: Welcome Message with Student Name
+# Constructors in Python: Welcome Message with Student Name
 
 ## 🎯 Aim
 To write a Python program that creates a **Student** class with a **default constructor** and a method to display a welcome message along with the student’s name provided by the user.
@@ -11,9 +11,22 @@ To write a Python program that creates a **Student** class with a **default cons
 5. **Execute the Program**: Instantiate the `Student` class and call the `show` method.
 
 ## 🧾 Program
+```
+name = input("Enter student name: ")
 
-Add code here
+class Student:
+    def __init__(self):
+        self.a = name
 
+    def show(self):
+        print("This is non-parameterized constructor")
+        print("Welcome", self.a)
+
+s = Student()
+s.show()
+```
 ## Output
+<img width="457" height="150" alt="{51EE90CC-9D48-4142-80A3-613E79645105}" src="https://github.com/user-attachments/assets/3e847a19-1c24-44b4-9623-1ee2f5202e2f" />
 
 ## Result
+The Python program to implement a non-parameterized constructor in a `Student` class and display a welcome message was executed successfully and the output was verified.
